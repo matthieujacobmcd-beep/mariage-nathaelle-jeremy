@@ -1200,12 +1200,5 @@
   if (rsvpToBrunch) rsvpToBrunch.addEventListener('click', (e) => { e.preventDefault(); document.getElementById('brunch').scrollIntoView({ behavior: 'smooth' }); });
 </script>
 
-<script>
-/* Aperçu police : ajouter ?police=italiana à l'adresse pour comparer (n'affecte pas les invités) */
-(function(){try{if(new URLSearchParams(location.search).get('police')!=='italiana')return;
-var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Italiana&display=swap';document.head.appendChild(l);
-function ap(){document.querySelectorAll('*').forEach(function(e){if(/Pinyon/i.test(getComputedStyle(e).fontFamily)){e.style.setProperty('font-family','Italiana, serif','important');e.style.setProperty('font-style','normal','important');e.style.setProperty('letter-spacing','0.02em','important');}});}
-window.addEventListener('load',function(){setTimeout(ap,300);setTimeout(ap,1500);});}catch(e){}})();
-</script>
 </body>
 </html>
