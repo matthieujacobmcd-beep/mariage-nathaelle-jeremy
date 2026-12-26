@@ -390,16 +390,19 @@
   #rsvpForm #message{ border:1px solid var(--gold-soft); padding:10px 12px; background:var(--ivory); resize:none; }
   .guest-allergy .g-detail{ resize:none; }
   .guest-allergy .g-detail{ display:none; margin-top:12px; border:1px solid var(--gold-soft); padding:10px 12px; font-size:16px; background:var(--ivory); }
-  .stay-panel{ border:1px solid var(--line); background:var(--ivory-deep); padding:44px 30px 36px; margin:38px 0; }
-  .stay-eyebrow{ display:block; text-align:center; font-family:'Jost',sans-serif; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:12px; }
+  .stay-panel{ border:1px solid #D9A09C; background:#F6EAE7; padding:44px 30px 36px; margin:38px 0; }
+  .stay-eyebrow{ display:block; text-align:center; font-family:'Jost',sans-serif; font-size:11px; letter-spacing:0.22em; text-transform:uppercase; color:#B25A58; margin-bottom:12px; }
   .field .stay-heading{ display:block; text-align:center; font-family:'Cormorant Garamond',serif; font-weight:500; font-style:normal; font-size:31px; line-height:1.15; color:var(--ink); letter-spacing:0; text-transform:none; margin-bottom:16px; text-wrap:balance; }
+  .field .stay-heading::after{ content:''; display:block; width:46px; height:1px; background:#C98A87; margin:18px auto 0; }
   .stay-info{ text-align:center; font-family:'EB Garamond',serif; font-size:17px; line-height:1.5; color:var(--ink-soft); max-width:560px; margin:0 auto 26px; }
   .stay-info strong{ color:inherit; font-weight:normal; font-style:italic; }
   .stay-panel .stay-dot{ display:none; }
-  .field.stay-panel .stay-choice label{ background:var(--ivory); border:1px solid var(--line); padding:28px 14px 24px; cursor:pointer; transition:all .25s ease; }
-  .field.stay-panel .stay-choice label:hover{ border-color:var(--gold); }
-  .field.stay-panel .stay-choice .stay-title{ font-style:normal; font-weight:500; font-size:23px; }
-  .field.stay-panel .stay-choice input:checked + label{ background:#E7DCD7; border-color:var(--gold); box-shadow:none; }
+  .field.stay-panel .stay-choice label{ background:#FFFBF9; border:1px solid #E3C3BF; padding:26px 10px 26px; cursor:pointer; transition:all .25s ease; }
+  .field.stay-panel .stay-choice label:hover{ border-color:#C98A87; }
+  .field.stay-panel .stay-choice .stay-title{ font-style:normal; font-weight:500; font-size:20px; white-space:nowrap; }
+  .field.stay-panel .stay-choice .stay-desc{ font-size:14.5px; line-height:1.3; }
+  .field.stay-panel .stay-choice input:checked + label{ background:#F0D9D5; border-color:#C98A87; box-shadow:none; }
+  .field.stay-panel .stay-choice input:checked + label .stay-title{ color:#8F3F3D; }
   .stay-error{ display:none; font-family:'Cormorant Garamond', serif; font-style:italic; font-size:17px; color:#A0524D; text-align:center; margin-top:10px; }
   .stay-choice{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
   .stay-choice input{ display:none; }
@@ -828,11 +831,11 @@
           <p class="stay-info">Nuit au château le 19 juin, puis brunch à 11h avec piscine et pétanque. <strong>Les places sont limitées</strong> : ne cochez la nuit (ou le brunch) que si vous êtes sûr(e) de rester, afin de laisser la place aux invités qui en ont la certitude.</p>
           <div class="stay-choice">
             <input type="radio" name="Hébergement" id="h-nb" value="Nuit &amp; brunch">
-            <label for="h-nb"><span class="stay-dot"></span><span class="stay-title">Nuit &amp; brunch</span><span class="stay-desc">Une chambre au château et le brunch du lendemain</span></label>
+            <label for="h-nb"><span class="stay-dot"></span><span class="stay-title">Nuit &amp; brunch</span></label>
             <input type="radio" name="Hébergement" id="h-n" value="Nuit seule">
-            <label for="h-n"><span class="stay-dot"></span><span class="stay-title">Nuit seule</span><span class="stay-desc">Une chambre au château</span></label>
+            <label for="h-n"><span class="stay-dot"></span><span class="stay-title">Nuit seule</span></label>
             <input type="radio" name="Hébergement" id="h-non" value="Non">
-            <label for="h-non"><span class="stay-dot"></span><span class="stay-title">Non merci</span><span class="stay-desc">Nous rentrerons après la soirée</span></label>
+            <label for="h-non"><span class="stay-dot"></span><span class="stay-title">Non merci</span></label>
           </div>
           <p class="stay-error" id="stayError">Merci de nous indiquer si vous souhaitez rester sur place.</p>
         </div>
